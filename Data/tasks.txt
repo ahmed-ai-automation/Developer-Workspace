@@ -1,0 +1,5 @@
+1: Setup repo
+2: Auth module
+3: DB schema
+4: API endpoints
+5: UI testing
